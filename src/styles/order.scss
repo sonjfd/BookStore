@@ -1,0 +1,51 @@
+.order-container {
+  .order-book {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 5px;
+
+    .book-content {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      width: 50%;
+      justify-content: space-between;
+
+      img {
+        width: 70px;
+        height: 70px;
+      }
+    }
+
+    .action {
+      width: 50%;
+      gap: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+  }
+
+  .order-sum {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    gap: 20px;
+
+    .calculate {
+      display: flex;
+      justify-content: space-between;
+
+      .sum-final {
+        color: #fe3834;
+        font-size: 22px;
+        font-weight: 400;
+      }
+    }
+  }
+}
